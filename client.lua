@@ -72,7 +72,7 @@ if Config.LabelDistance > 0 then
                 for _, p in pairs(points) do
                     if p.blip and #(vector3(p.x, p.y, p.z) - at) < Config.LabelDistance then
                         near = true
-                        SixM.DrawText3D(p.label, p.x, p.y, p.z + 1.2, { size = 20, bold = true, color = { 241, 230, 210, 255 } })
+                        SudoSix.DrawText3D(p.label, p.x, p.y, p.z + 1.2, { size = 20, bold = true, color = { 241, 230, 210, 255 } })
                     end
                 end
             end
