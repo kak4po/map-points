@@ -3,7 +3,7 @@
 Config = {}
 
 Config.Points = {
-    { id = 'airport', label = 'Vice City Airport', category = 'travel', x = -2181.0, y = -791.0, z = 4.5 },
+    -- { id = 'runway', label = 'Airport Runway', category = 'travel', x = -3553.8, y = -258.0, z = 9.1 },
     -- { id = 'club', label = 'Club', category = 'fun', x = 0.0, y = 0.0, z = 0.0, radius = 60 },
 }
 
